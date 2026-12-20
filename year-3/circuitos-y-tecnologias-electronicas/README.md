@@ -1,0 +1,14 @@
+# Circuitos y Tecnologías Electrónicas
+
+**University:** Universitat Autònoma de Barcelona (UAB)  
+**Course:** 3rd Year (3er curso)
+
+## Labs & Projects
+
+| Lab | Topic | Tools / Equipment | Summary |
+| --- | --- | --- | --- |
+| Lab 1 | _Add topic_ | _e.g., Oscilloscope, LTspice, Vivado, C_ | _Short summary of what you built or measured_ |
+
+## Notes & Takeaways
+
+<!-- Add key concepts, schematics, measurements, or photos here -->
